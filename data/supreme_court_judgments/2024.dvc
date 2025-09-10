@@ -1,0 +1,6 @@
+outs:
+- md5: 88bb8a9ffa9581c17de2cbddcdcb752e.dir
+  size: 124442497
+  nfiles: 400
+  hash: md5
+  path: '2024'

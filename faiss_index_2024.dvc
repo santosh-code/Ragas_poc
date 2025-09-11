@@ -1,0 +1,6 @@
+outs:
+- md5: 9a4c8ce2dd73d847ca2469d9814cbaa2.dir
+  size: 94315661
+  nfiles: 2
+  hash: md5
+  path: faiss_index_2024
